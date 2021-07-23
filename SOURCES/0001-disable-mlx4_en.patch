@@ -1,0 +1,4 @@
+--- a/src/Makefile
++++ b/src/Makefile
+@@ -8 +7,0 @@
+-obj-$(CONFIG_MLX4_EN)               += mlx4_en.o
