@@ -61,7 +61,7 @@ Requires:         kernel-core-uname-r = %{kernel_version}.%{_arch}
 Requires:         kernel-modules = %{kernel_version}
 Requires:         kernel-modules-uname-r = %{kernel_version}.%{_arch}
 
-Provides:         kernel-modules = %{kernel_version}.%{_arch}
+Provides:         installonlypkg(kernel-module)
 }
 
 Requires(post):   /usr/sbin/depmod
