@@ -14,6 +14,7 @@
 
 %global _use_internal_dependency_generator 0
 %global __find_requires %{nil}
+%global __find_provides /usr/lib/rpm/find-provides
 
 %global debug_package %{nil}
 
@@ -42,7 +43,6 @@ ExclusiveArch:    x86_64 aarch64
 
 BuildRequires:    elfutils-libelf-devel
 BuildRequires:    gcc
-BuildRequires:    kernel-rpm-macros
 BuildRequires:    kmod
 BuildRequires:    make
 BuildRequires:    redhat-rpm-config
