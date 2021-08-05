@@ -57,7 +57,7 @@ BuildRequires:    kernel-devel = %{kernel_version}
 
 Supplements:      kernel = %{kernel_version}
 
-Requires:         (kernel = %{kernel_version} if kernel)
+Requires:         kernel-core = %{kernel_version}
 
 Provides:         kernel-modules = %{kernel_version}.%{_arch}
 }
