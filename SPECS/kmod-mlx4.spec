@@ -66,8 +66,6 @@ Provides:         kernel-modules = %{kernel_version}.%{_arch}
 Requires(post):   /usr/sbin/depmod
 Requires(postun): /usr/sbin/depmod
 
-Provides:         %{name} = %{?epoch:%{epoch}:}%{version}-%{release}
-
 
 %description
 This package provides the Mellanos ConnectX HCA (%{pkg}) driver. Compared to
