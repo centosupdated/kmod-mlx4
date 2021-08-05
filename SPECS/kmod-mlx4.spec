@@ -55,8 +55,6 @@ BuildRequires:    kernel-devel >= %{kernel_version_min}
 %{?kernel_version:
 BuildRequires:    kernel-devel = %{kernel_version}
 
-Supplements:      kernel = %{kernel_version}
-
 Requires:         kernel-core = %{kernel_version}
 Requires:         kernel-modules = %{kernel_version}
 
