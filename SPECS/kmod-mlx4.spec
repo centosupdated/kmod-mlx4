@@ -54,9 +54,12 @@ BuildRequires:    kernel-devel >= %{kernel_version_min}
 
 %{?kernel_version:
 BuildRequires:    kernel-devel = %{kernel_version}
+BuildRequires:    kernel-devel-uname-r = %{kernel_version}.%{_arch}
 
 Requires:         kernel-core = %{kernel_version}
+Requires:         kernel-core-uname-r = %{kernel_version}.%{_arch}
 Requires:         kernel-modules = %{kernel_version}
+Requires:         kernel-modules-uname-r = %{kernel_version}.%{_arch}
 
 Provides:         kernel-modules = %{kernel_version}.%{_arch}
 }
