@@ -49,6 +49,7 @@ Requires:         kernel-modules = %{kernel_version}
 Requires:         kernel-modules-uname-r = %{kernel_version}.%{_arch}
 
 Provides:         installonlypkg(kernel-module)
+Provides:         kernel-modules = %{kernel_version}
 Provides:         %{name}-%{kernel_version}.%{_arch} = %{?epoch:%{epoch}:}%{version}-%{release}
 
 Requires(post):   /usr/sbin/depmod
