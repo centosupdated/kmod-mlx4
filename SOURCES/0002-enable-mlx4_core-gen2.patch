@@ -1,0 +1,11 @@
+--- a/src/Makefile
++++ b/src/Makefile
+@@ -1,6 +1,8 @@
+ # SPDX-License-Identifier: GPL-2.0
+ obj-$(CONFIG_MLX4_CORE)		+= mlx4_core.o
+ 
++ccflags-y += -DCONFIG_MLX4_CORE_GEN2
++
+ mlx4_core-y :=	alloc.o catas.o cmd.o cq.o eq.o fw.o fw_qos.o icm.o intf.o \
+ 		main.o mcg.o mr.o pd.o port.o profile.o qp.o reset.o sense.o \
+ 		srq.o resource_tracker.o crdump.o
