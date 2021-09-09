@@ -2,7 +2,7 @@
 
 %global driver_version 4.18.0-305.el8
 
-%global kernel_version 4.18.0-305.12.1.el8_4
+%global kernel_version 4.18.0-305.17.1.el8_4
 
 %global _use_internal_dependency_generator 0
 %global __find_requires %{nil}
@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0
-Release:          305.12.1%{?dist}
+Release:          305.17.1%{?dist}
 Summary:          Mellanox ConnectX HCA (%{pkg}) driver
 
 License:          GPLv2 and (BSD or GPLv2)
@@ -169,6 +169,13 @@ fi
 
 
 %changelog
+* Thu Sep  9 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-305.17.1
+- Set specific kernel version to use
+- Rename kernel_version_min to driver_version
+- Add Provides kernel-modules
+- Add .%{_arch} to kernel-modules provides version
+- Rebuild for 4.18.0-305.17.1.el8_4
+
 * Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-305.12.1
 - Rebuild for 4.18.0-305.12.1.el8_4
 
