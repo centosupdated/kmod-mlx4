@@ -2,7 +2,7 @@
 
 %global driver_version 5.14.0-1.el9
 
-%global kernel_version 5.14.0-1.el9
+%global kernel_version 5.14.0-2.el9
 
 %global _use_internal_dependency_generator 0
 %global __find_requires %{nil}
@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.14.0
-Release:          1%{?dist}
+Release:          2%{?dist}
 Summary:          Mellanox ConnectX HCA (%{pkg}) driver
 
 License:          GPLv2 and (BSD or GPLv2)
@@ -169,5 +169,8 @@ fi
 
 
 %changelog
+* Wed Sep 15 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14.0-2
+- Rebuild for 5.14.0-2.el9
+
 * Tue Aug 31 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14.0-1
 - Initial version
