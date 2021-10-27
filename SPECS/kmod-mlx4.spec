@@ -20,7 +20,7 @@
 
 
 Name:             kmod-%{pkg}
-Version:          4.18.0~315
+Version:          4.18.0.315
 Release:          1%{?dist}
 Summary:          Mellanox ConnectX HCA (%{pkg}) driver
 
@@ -151,7 +151,7 @@ fi
 
 
 %changelog
-* Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0~315-1
+* Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.315-1
 - Add driver release number to version
 
 * Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-350
