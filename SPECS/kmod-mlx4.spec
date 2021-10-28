@@ -2,7 +2,7 @@
 
 %global driver_version 4.18.0-305.el8
 
-%global kernel_version 4.18.0-305.3.1.el8_4
+%global kernel_version 4.18.0-305.7.1.el8_4
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -152,8 +152,8 @@ fi
 
 %changelog
 * Thu Oct 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.305-1
-- Convert to kABI tracking kmod package (kernel >= 4.18.0-305.3.1.el8)
-- Build 4.18.0-305.el8 for 4.18.0-305.3.1.el8_4
+- Convert to kABI tracking kmod package (kernel >= 4.18.0-305.7.1.el8)
+- Build 4.18.0-305.el8 for 4.18.0-305.7.1.el8_4
 - Use release number independent of kernel
 - Add driver release number to version
 
