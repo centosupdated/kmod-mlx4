@@ -1,8 +1,8 @@
 %global pkg mlx4
 
-%global driver_version 4.18.0-305.el8
+%global driver_version 4.18.0-348.el8
 
-%global kernel_version 4.18.0-305.7.1.el8_4
+%global kernel_version 4.18.0-348.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -20,7 +20,7 @@
 
 
 Name:             kmod-%{pkg}
-Version:          4.18.0.305
+Version:          4.18.0.348
 Release:          1%{?dist}
 Summary:          Mellanox ConnectX HCA (%{pkg}) driver
 
@@ -151,6 +151,9 @@ fi
 
 
 %changelog
+* Tue Nov 09 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.348-1
+- Update to 4.18.0-348.el8
+
 * Thu Oct 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.305-1
 - Convert to kABI tracking kmod package (kernel >= 4.18.0-305.7.1.el8)
 - Build 4.18.0-305.el8 for 4.18.0-305.7.1.el8_4
