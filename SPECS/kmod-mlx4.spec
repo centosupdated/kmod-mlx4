@@ -161,32 +161,7 @@ fi
 - Rebuild for 4.18.0-326.el8
 
 * Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.315-1
-- Add driver release number to version
-
-* Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-350
-- Use release number independent of kernel
+- Convert to kABI tracking kmod package (kernel >= 4.18.0-315.el8)
 - Build 4.18.0-315.el8 for 4.18.0-315.el8
-
-* Wed Oct 27 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-348
-- Convert to kABI tracking kmod package (kernel >= 4.18.0-326.el8)
-
-* Mon Aug 30 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-338
-- Set specific kernel version to use
-- Rename kernel_version_min to driver_version
-- Add Provides kernel-modules
-- Rebuild for 4.18.0-338.el8
-
-* Thu Aug 19 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-331
-- Rebuild for 4.18.0-331.el8
-
-* Wed Aug 11 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-326
-- Rebuild for 4.18.0-326.el8
-- Fix provides/requires
-- Fix kernel dependencies
-- Add convenient provides kmod-aacraid-`uname -r`
-- Fix installonlypkg detection
-- Recreate source tarballs
-- Rebuild for dist = .el8s
-
-* Fri Jul 23 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0-315
-- Initial version
+- Use release number independent of kernel
+- Add driver release number to version
