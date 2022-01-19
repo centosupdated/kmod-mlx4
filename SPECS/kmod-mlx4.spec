@@ -17,7 +17,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.14.0.1
-Release:          9%{?dist}
+Release:          10%{?dist}
 Summary:          Mellanox ConnectX HCA (%{pkg}) driver
 
 License:          GPLv2 and (BSD or GPLv2)
@@ -27,7 +27,7 @@ Source0:          %{pkg}-%{driver_version}.tar.xz
 Patch1:           0001-disable-mlx4_en.patch
 Patch2:           0002-enable-mlx4_core-gen2.patch
 
-ExclusiveArch:    x86_64 aarch64
+ExclusiveArch:    x86_64 aarch64 ppc64le
 
 BuildRequires:    elfutils-libelf-devel
 BuildRequires:    gcc
@@ -147,6 +147,9 @@ fi
 
 
 %changelog
+* Wed Jan 19 2022 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14.0.1-10
+- Enable ppc64le
+
 * Wed Jan 19 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.1-9
 - Rebuild for 5.14.0-44.el9
 
