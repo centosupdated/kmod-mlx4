@@ -1,8 +1,8 @@
 %global pkg mlx4
 
-%global driver_version 5.14.0-1.el9
+%global driver_version 5.14.0-50.el9
 
-%global kernel_version 5.14.0-49.el9
+%global kernel_version 5.14.0-50.el9
 
 %global debug_package %{nil}
 
@@ -16,8 +16,8 @@
 
 
 Name:             kmod-%{pkg}
-Version:          5.14.0.1
-Release:          13%{?dist}
+Version:          5.14.0.50
+Release:          1%{?dist}
 Summary:          Mellanox ConnectX HCA (%{pkg}) driver
 
 License:          GPLv2 and (BSD or GPLv2)
@@ -152,6 +152,9 @@ fi
 
 
 %changelog
+* Tue Feb 01 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.50-1
+- Update to 5.14.0-50.el9
+
 * Sat Jan 29 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.1-13
 - Rebuild for 5.14.0-49.el9
 
